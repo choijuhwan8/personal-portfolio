@@ -1,8 +1,10 @@
 name: Fetch Daily Markets Brief
 
 on:
-  schedule:
-    - cron: "0 11 * * *" # 7PM SGT (UTC+8) = 11AM UTC
+  # Daily schedule disabled to stop Anthropic API spend.
+  # To re-enable, restore:
+  # schedule:
+  #   - cron: "0 11 * * *" # 7PM SGT (UTC+8) = 11AM UTC
   workflow_dispatch: # allow manual trigger from GitHub UI
 
 jobs:
